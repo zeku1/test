@@ -21,8 +21,6 @@
     </head>
     <body>
         Hello world!
-        <button>Sumbit</button>
-        <button>Sumbit1</button>
-        <button>Sumbit2</button>
+   
     </body>
 </html>
